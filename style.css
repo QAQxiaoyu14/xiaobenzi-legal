@@ -1,0 +1,45 @@
+:root{--bg:#faf7f1;--ink:#26221c;--muted:#6f6656;--faint:#8a8172;
+--accent:#7a5c1e;--line:#e3d9c6;--soft:#f1eadd;--edge:#c9b48a;
+--warn-edge:#b0764a;--warn-bg:#f7ecdd}
+@media(prefers-color-scheme:dark){:root{--bg:#171512;--ink:#ece5d8;
+--muted:#b3a893;--faint:#8d8471;--accent:#d9b878;--line:#35301f;
+--soft:#221e17;--edge:#6b5a38;--warn-edge:#c08a54;--warn-bg:#26201a}}
+*{box-sizing:border-box}
+body{margin:0;padding:30px 20px 56px;font-family:-apple-system,
+'PingFang SC','Microsoft YaHei',sans-serif;line-height:1.8;
+color:var(--ink);background:var(--bg);-webkit-text-size-adjust:100%}
+main{max-width:680px;margin:0 auto}
+h1{font-family:'Songti SC','STSong','SimSun',serif;font-size:28px;
+line-height:1.35;margin:12px 0 8px;letter-spacing:.02em}
+h2{font-size:18px;margin:36px 0 6px}h3{font-size:16px;margin-top:22px}
+p,li{font-size:15.5px}ul{padding-left:22px}
+blockquote{margin:16px 0;padding:12px 16px;background:var(--soft);
+border-left:4px solid var(--edge);border-radius:6px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+nav{font-size:13.5px;margin-bottom:26px;color:var(--faint);line-height:2}
+nav a{color:var(--muted)}nav a[aria-current]{color:var(--accent);font-weight:600}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+font-size:13px;color:var(--faint);line-height:1.9}
+hr{border:none;border-top:1px solid var(--line);margin:28px 0}
+.lede{font-size:16.5px;color:var(--muted);margin:0 0 6px}
+.updated{font-size:13px;color:var(--faint);margin:0}
+.toc{list-style:none;padding:0;margin:26px 0 0}
+.toc li{border-bottom:1px solid var(--line)}
+.toc li:first-child{border-top:1px solid var(--line)}
+.toc a{display:block;padding:16px 4px;color:var(--ink)}
+.toc .t{font-size:17px;font-weight:600}
+.toc .d{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.toc .arrow{float:right;color:var(--faint);font-size:17px}
+.promise{list-style:none;padding:0;margin:14px 0 0}
+.promise li{position:relative;padding:13px 2px 13px 34px;
+border-bottom:1px solid var(--line)}
+.promise li:first-child{border-top:1px solid var(--line)}
+.promise .mark{position:absolute;left:4px;top:14px;width:19px;height:19px;
+border-radius:50%;background:var(--soft);color:var(--accent);
+font-size:12px;line-height:19px;text-align:center;font-weight:600}
+.cannot{margin-top:8px;padding:6px 18px 10px;background:var(--warn-bg);
+border-left:4px solid var(--warn-edge);border-radius:8px}
+.cannot li{border-bottom-color:transparent;padding-top:11px;padding-bottom:11px}
+.cannot li:first-child{border-top:none}
+.cannot .mark{background:transparent;color:var(--warn-edge);
+border:1.5px solid var(--warn-edge);line-height:16px}
