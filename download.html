@@ -14,6 +14,11 @@ h1{font-size:44px;margin:0 0 8px;letter-spacing:-.02em}
 .btn{display:block;text-align:center;background:#111;color:#fff;text-decoration:none;font-size:17px;font-weight:600;padding:16px;border-radius:999px;margin:12px 0}
 .btn.ghost{background:#fff;color:#111;border:1.5px solid #111}
 .meta{font-size:13px;color:#888;text-align:center;margin:4px 0 28px}
+.scan{border-top:1px solid #eee;margin-top:-8px;padding-top:16px;text-align:center}
+.scan-title{display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:600;color:#111}
+.scan p{font-size:13px;color:#666;margin:6px 0 10px}
+.scan-links{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.scan-links a{font-size:13px;font-weight:600;color:#111;text-decoration:none;border:1px solid #ddd;border-radius:999px;padding:7px 14px}
 h2{font-size:17px;margin:36px 0 6px}
 p,li{font-size:15px;color:#333}
 ul{padding-left:20px;margin:6px 0}
@@ -31,6 +36,15 @@ footer a{color:#666}
 <a class="btn" href="https://github.com/QAQxiaoyu14/xiaobenzi-legal/releases/download/v2.0.1/Benboo-2.0.1.apk">下载安卓版 APK</a>
 <a class="btn ghost" href="https://github.com/QAQxiaoyu14/xiaobenzi-legal/releases/download/v2.0.15/Benboo-2.0.15.ipa">下载 iOS 版 IPA</a>
 <p class="meta">iOS 版本 2.0.15 · 安卓版本 2.0.1 · 安卓直接安装 · iOS 需自签（见下）</p>
+
+<div class="scan">
+<div class="scan-title"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a9e54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg><span data-scan="title">公开安全扫描 · 0 检出</span></div>
+<p data-scan="body">iOS 2.0.15 安装包于 2026-12-29 经两家平台公开扫描，均未检出威胁。报告公开可查：</p>
+<div class="scan-links">
+<a href="https://www.virustotal.com/gui/file/47e039a2ffee3815abcb3793591d2c73f1aeb870967adf4cbebe5d9c04bd244a" target="_blank" rel="noopener">VirusTotal 0/59</a>
+<a href="https://metadefender.com/results/file/bzI2MTIyOUx0WUZ2MDVoYmlFNTZocFZDeUtS_mdaas/overview" target="_blank" rel="noopener"><span data-scan="md">MetaDefender 0 检出</span></a>
+</div>
+</div>
 
 <h2>装好之后</h2>
 <ul>
@@ -50,5 +64,11 @@ footer a{color:#666}
 <a href="pricing.html">定价</a> · <a href="promise.html">隐私承诺</a> · <a href="terms.html">用户协议</a> · <a href="privacy.html">隐私政策</a>
 </footer>
 </main>
+<script>
+(function(){var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";var t={};
+if(/^ja/i.test(l)){t={title:"公開セキュリティスキャン · 検出 0 件",body:"iOS 2.0.15 インストーラーは 2026-12-29 に2つのプラットフォームで公開スキャンされ、脅威は検出されませんでした。レポートはこちら：",md:"MetaDefender 検出 0 件"};}
+else if(!/^zh/i.test(l)){t={title:"Public security scan · 0 detections",body:"The iOS 2.0.15 installer was publicly scanned by two platforms on 2026-12-29 with no threats detected. Reports:",md:"MetaDefender 0 detections"};}
+Object.keys(t).forEach(function(k){var e=document.querySelector('[data-scan="'+k+'"]');if(e)e.textContent=t[k];});})();
+</script>
 </body>
 </html>
