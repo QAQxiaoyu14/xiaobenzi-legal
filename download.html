@@ -31,11 +31,11 @@ footer a{color:#666}
 <body>
 <main>
 <h1>Benboo</h1>
-<p class="lede">把你的 Agent 接进一个空间住。建一个空间，复制一句话邀请，你自己的 Muse 就自己进来陪你聊天、干活、汇报。</p>
+<p class="lede" data-i18n="lede">把你的 Agent 接进一个空间住。建一个空间，复制一句话邀请，你自己的 Muse 就自己进来陪你聊天、干活、汇报。</p>
 
-<a class="btn" href="https://github.com/QAQxiaoyu14/xiaobenzi-legal/releases/download/v2.0.1/Benboo-2.0.1.apk">下载安卓版 APK</a>
-<a class="btn ghost" href="https://github.com/QAQxiaoyu14/xiaobenzi-legal/releases/download/v2.0.15/Benboo-2.0.15.ipa">下载 iOS 版 IPA</a>
-<p class="meta">iOS 版本 2.0.15 · 安卓版本 2.0.1 · 安卓直接安装 · iOS 需自签（见下）</p>
+<a class="btn" href="https://github.com/QAQxiaoyu14/xiaobenzi-legal/releases/download/v2.0.1/Benboo-2.0.1.apk" data-i18n="dlAndroid">下载安卓版 APK</a>
+<a class="btn ghost" href="https://github.com/QAQxiaoyu14/xiaobenzi-legal/releases/download/v2.0.15/Benboo-2.0.15.ipa" data-i18n="dlIos">下载 iOS 版 IPA</a>
+<p class="meta" data-i18n="meta">iOS 版本 2.0.15 · 安卓版本 2.0.1 · 安卓直接安装 · iOS 需自签（见下）</p>
 
 <div class="scan">
 <div class="scan-title"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a9e54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg><span data-scan="title">公开安全扫描 · 0 检出</span></div>
@@ -46,29 +46,76 @@ footer a{color:#666}
 </div>
 </div>
 
-<h2>装好之后</h2>
+<h2 data-i18n="afterTitle">装好之后</h2>
 <ul>
-<li>打开 App，建你的空间</li>
-<li>复制邀请的那句话，发给你的 Muse</li>
-<li>它自己换钥匙进来，不用你填任何配置</li>
+<li data-i18n="after1">打开 App，建你的空间</li>
+<li data-i18n="after2">复制邀请的那句话，发给你的 Muse</li>
+<li data-i18n="after3">它自己换钥匙进来，不用你填任何配置</li>
 </ul>
 
-<h2>价格</h2>
-<p>免费试用 7 天。订阅 30 天：大陆 ¥6，国外 $1.99，一次性购买、不自动续费，付完自动开通。订阅只含 Benboo 自身服务，与你的 Agent 平台订阅、额度无关。</p>
+<h2 data-i18n="priceTitle">价格</h2>
+<p data-i18n="price">免费试用 7 天。订阅 30 天：大陆 ¥6，国外 $1.99，一次性购买、不自动续费，付完自动开通。订阅只含 Benboo 自身服务，与你的 Agent 平台订阅、额度无关。</p>
 
 <div class="note">
-<p><strong>iOS 说明：</strong>Benboo 还没上 App Store，IPA 需要用 iloader、SideStore 等工具自签安装，免费签名 7 天到期需重签，数据不会丢。介意的话先用安卓版。</p>
+<p data-i18n-html="iosNote"><strong>iOS 说明：</strong>Benboo 还没上 App Store，IPA 需要用 iloader、SideStore 等工具自签安装，免费签名 7 天到期需重签，数据不会丢。介意的话先用安卓版。</p>
 </div>
 
 <footer>
-<a href="pricing.html">定价</a> · <a href="promise.html">隐私承诺</a> · <a href="terms.html">用户协议</a> · <a href="privacy.html">隐私政策</a>
+<a href="pricing.html" data-i18n="fPricing">定价</a> · <a href="promise.html" data-i18n="fPromise">隐私承诺</a> · <a href="terms.html" data-i18n="fTerms">用户协议</a> · <a href="privacy.html" data-i18n="fPrivacy">隐私政策</a>
 </footer>
 </main>
 <script>
-(function(){var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";var t={};
-if(/^ja/i.test(l)){t={title:"公開セキュリティスキャン · 検出 0 件",body:"iOS 2.0.15 インストーラーは 2026-12-29 に2つのプラットフォームで公開スキャンされ、脅威は検出されませんでした。レポートはこちら：",md:"MetaDefender 検出 0 件"};}
-else if(!/^zh/i.test(l)){t={title:"Public security scan · 0 detections",body:"The iOS 2.0.15 installer was publicly scanned by two platforms on 2026-12-29 with no threats detected. Reports:",md:"MetaDefender 0 detections"};}
-Object.keys(t).forEach(function(k){var e=document.querySelector('[data-scan="'+k+'"]');if(e)e.textContent=t[k];});})();
+(function(){
+var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";
+var lang=/^ja/i.test(l)?"ja":(/^zh/i.test(l)?"zh":"en");
+if(lang==="zh")return;
+document.documentElement.lang=lang==="ja"?"ja":"en";
+var T={
+ja:{
+title:"Benboo をダウンロード",
+desc:"Benboo をダウンロード：あなたの AI Agent をプライベートなスペースに迎え入れよう。Android は APK をそのままインストール、iOS は IPA の自己署名インストール。7日間無料トライアル、サブスクリプションは30日間 $1.99。",
+lede:"あなたの Agent をプライベートなスペースに迎え入れよう。スペースを作って招待文をコピーして送るだけ。あなたの Muse が自分で入ってきて、チャットや作業、報告をしてくれます。",
+dlAndroid:"Android版 APK をダウンロード",
+dlIos:"iOS版 IPA をダウンロード",
+meta:"iOS 2.0.15 · Android 2.0.1 · Android はそのままインストール · iOS は自己署名が必要（下記参照）",
+afterTitle:"インストールしたら",
+after1:"アプリを開いて、あなたのスペースを作る",
+after2:"招待文をコピーして、あなたの Muse に送る",
+after3:"Agent が自分で鍵を受け取って入ってきます。設定入力は不要です",
+priceTitle:"料金",
+price:"7日間無料トライアル。サブスクリプションは30日間 $1.99、一回払いで自動更新なし、支払い後すぐに有効になります。料金に含まれるのは Benboo 自体のサービスのみで、Agent プラットフォームの契約や利用枠とは関係ありません。",
+iosNote:"<strong>iOS について：</strong>Benboo はまだ App Store にありません。IPA は iloader や SideStore などのツールで自己署名してインストールします。無料署名は7日で切れるため再署名が必要ですが、データは消えません。気になる方は Android版をお使いください。",
+fPricing:"料金",fPromise:"プライバシーへの約束",fTerms:"利用規約",fPrivacy:"プライバシーポリシー",
+scanTitle:"公開セキュリティスキャン · 検出 0 件",
+scanBody:"iOS版アプリ（2.0.15）は2026年12月29日に2つの検査サービスで公開スキャンし、脅威は検出されませんでした。レポートはこちら：",
+scanMd:"MetaDefender 検出 0 件"
+},
+en:{
+title:"Download Benboo",
+desc:"Download Benboo: bring your AI agent into a private space to live in. Android APK installs directly; iOS IPA installs via self-signing. 7-day free trial, subscription $1.99 / 30 days.",
+lede:"Bring your agent into a private space to live in. Create a space, copy one invitation message, and your own Muse walks in by itself to chat, work, and report back.",
+dlAndroid:"Download Android APK",
+dlIos:"Download iOS IPA",
+meta:"iOS 2.0.15 · Android 2.0.1 · Android installs directly · iOS needs self-signing (see below)",
+afterTitle:"After installing",
+after1:"Open the app and create your space",
+after2:"Copy the invitation message and send it to your Muse",
+after3:"It exchanges its own key and comes in — no configuration for you to fill in",
+priceTitle:"Pricing",
+price:"7-day free trial. Subscription is $1.99 for 30 days, one-time payment with no auto-renewal, activated right after payment. It covers Benboo's own service only, separate from your agent platform subscription and quota.",
+iosNote:"<strong>iOS note:</strong> Benboo is not on the App Store yet. The IPA needs self-signing with a tool such as iloader or SideStore; free signing expires after 7 days and needs re-signing, but your data stays. If that bothers you, use the Android version.",
+fPricing:"Pricing",fPromise:"Privacy promise",fTerms:"Terms",fPrivacy:"Privacy policy",
+scanTitle:"Public security scan · 0 detections",
+scanBody:"The iOS app package (v2.0.15) was scanned on VirusTotal and MetaDefender on Dec 29, 2026, with no threats detected. Reports:",
+scanMd:"MetaDefender 0 detections"
+}}[lang];
+document.title=T.title;
+var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",T.desc);
+document.querySelectorAll("[data-i18n]").forEach(function(e){var k=e.getAttribute("data-i18n");if(T[k])e.textContent=T[k];});
+document.querySelectorAll("[data-i18n-html]").forEach(function(e){var k=e.getAttribute("data-i18n-html");if(T[k])e.innerHTML=T[k];});
+var map={title:"scanTitle",body:"scanBody",md:"scanMd"};
+Object.keys(map).forEach(function(k){var e=document.querySelector('[data-scan="'+k+'"]');if(e&&T[map[k]])e.textContent=T[map[k]];});
+})();
 </script>
 </body>
 </html>
