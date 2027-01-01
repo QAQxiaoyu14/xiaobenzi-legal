@@ -39,10 +39,9 @@ footer a{color:#666}
 
 <div class="scan">
 <div class="scan-title"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a9e54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg><span data-scan="title">公开安全扫描 · 0 检出</span></div>
-<p data-scan="body">iOS 2.0.15 安装包于 2026-12-29 经两家平台公开扫描，均未检出威胁。报告公开可查：</p>
+<p data-scan="body">安卓 2.0.22 安装包于 2027-01-02 经 VirusTotal 公开扫描，0/65，未检出威胁。报告公开可查：</p>
 <div class="scan-links">
-<a href="https://www.virustotal.com/gui/file/47e039a2ffee3815abcb3793591d2c73f1aeb870967adf4cbebe5d9c04bd244a" target="_blank" rel="noopener">VirusTotal 0/59</a>
-<a href="https://metadefender.com/results/file/bzI2MTIyOUx0WUZ2MDVoYmlFNTZocFZDeUtS_mdaas/overview" target="_blank" rel="noopener"><span data-scan="md">MetaDefender 0 检出</span></a>
+<a href="https://www.virustotal.com/gui/file/500a9a963df671a4d5025bf318c91945b26b870c98c8d328c951662b9521af63" target="_blank" rel="noopener">VirusTotal 0/65</a>
 </div>
 </div>
 
@@ -87,8 +86,7 @@ price:"7日間無料トライアル。サブスクリプションは30日間 $1.
 iosNote:"<strong>iOS について：</strong>Benboo はまだ App Store にありません。IPA は iloader や SideStore などのツールで自己署名してインストールします。無料署名は7日で切れるため再署名が必要ですが、データは消えません。気になる方は Android版をお使いください。",
 fPricing:"料金",fPromise:"プライバシーへの約束",fTerms:"利用規約",fPrivacy:"プライバシーポリシー",
 scanTitle:"公開セキュリティスキャン · 検出 0 件",
-scanBody:"iOS版アプリ（2.0.15）は2026年12月29日に2つの検査サービスで公開スキャンし、脅威は検出されませんでした。レポートはこちら：",
-scanMd:"MetaDefender 検出 0 件"
+scanBody:"Android版アプリ（2.0.22）は2027年1月2日に VirusTotal で公開スキャンし、0/65、脅威は検出されませんでした。レポートはこちら："
 },
 en:{
 title:"Download Benboo",
@@ -106,14 +104,13 @@ price:"7-day free trial. Subscription is $1.99 for 30 days, one-time payment wit
 iosNote:"<strong>iOS note:</strong> Benboo is not on the App Store yet. The IPA needs self-signing with a tool such as iloader or SideStore; free signing expires after 7 days and needs re-signing, but your data stays. If that bothers you, use the Android version.",
 fPricing:"Pricing",fPromise:"Privacy promise",fTerms:"Terms",fPrivacy:"Privacy policy",
 scanTitle:"Public security scan · 0 detections",
-scanBody:"The iOS app package (v2.0.15) was scanned on VirusTotal and MetaDefender on Dec 29, 2026, with no threats detected. Reports:",
-scanMd:"MetaDefender 0 detections"
+scanBody:"The Android app package (v2.0.22) was scanned on VirusTotal on Jan 2, 2027: 0/65, no threats detected. Report:"
 }}[lang];
 document.title=T.title;
 var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",T.desc);
 document.querySelectorAll("[data-i18n]").forEach(function(e){var k=e.getAttribute("data-i18n");if(T[k])e.textContent=T[k];});
 document.querySelectorAll("[data-i18n-html]").forEach(function(e){var k=e.getAttribute("data-i18n-html");if(T[k])e.innerHTML=T[k];});
-var map={title:"scanTitle",body:"scanBody",md:"scanMd"};
+var map={title:"scanTitle",body:"scanBody"};
 Object.keys(map).forEach(function(k){var e=document.querySelector('[data-scan="'+k+'"]');if(e&&T[map[k]])e.textContent=T[map[k]];});
 })();
 </script>
